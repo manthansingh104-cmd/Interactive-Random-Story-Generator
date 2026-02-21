@@ -1,0 +1,68 @@
+/* Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  background: linear-gradient(to right, #051555, #150d1d);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Input Section */
+div {
+  margin: 15px 0;
+  color: aliceblue;
+}
+
+/* Label Styling */
+label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* Text Input */
+input[type="text"] {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #0b0202;
+  width: 220px;
+}
+
+/* Fieldset Styling */
+fieldset {
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 15px 25px;
+  color: white;
+}
+
+/* Button Styling */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff6b6b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff3b3b;
+  transform: scale(1.05);
+}
+
+/* Story Output */
+.story {
+  margin-top: 20px;
+  padding: 15px;
+  width: 300px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  visibility: hidden; /* Will show when JS runs */
+}
