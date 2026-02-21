@@ -59,11 +59,7 @@ https://your-username.github.io/random-story-generator/
 
 ---
 
-## 📸 Preview
 
-(Add a screenshot here later if you want)
-
----
 
 ## 📌 Author
 
